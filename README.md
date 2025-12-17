@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AEGL940910HCSNZS04
+AEGL940910HCSNZS04
